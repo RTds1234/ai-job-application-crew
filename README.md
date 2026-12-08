@@ -4,6 +4,12 @@ Paste a resume and a job description. Four AI agents (CrewAI + Groq) return a
 skills-match analysis, a tailored summary, a cover letter and 5 interview
 questions with model answers.
 
+## Demo Video
+
+https://github.com/user-attachments/assets/8d2ee669-08ba-4fd3-bef7-1ddf8acb2d89
+
+
+
 **Live demo:** https://ai-job-application-crew-vgshbk56cavkczp9veejo2.streamlit.app/
 *(If the app is asleep, click the wake-up button and wait about 30 seconds.)*
 
