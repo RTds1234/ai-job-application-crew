@@ -7,8 +7,8 @@ from src.ui_style import show_banner
 st.set_page_config(page_title="AI Job Crew", page_icon="🚀", layout="wide")
 show_banner()  # gradient header + agent cards
 left, right = st.columns(2)  # two text boxes side by side
-resume = left.text_area("📄 Your resume text", height=250)
-job_description = right.text_area("💼 Job description", height=250)
+resume = left.text_area("📄 Your resume text", height=250,max_chars=8000)
+job_description = right.text_area("💼 Job description", height=250,max_chars=8000)
 if st.button("✨ Generate my application", type="primary", use_container_width=True):
     if len(resume) < 50 or len(job_description) < 30:
         st.warning("Please paste a longer resume and job description.")
