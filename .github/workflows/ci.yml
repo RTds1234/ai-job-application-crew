@@ -1,0 +1,18 @@
+# ci.yml - runs the tests on every push and pull request
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4          # download your code
+      - uses: actions/setup-python@v5      # install Python
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -v           # no GROQ key needed: the LLM is mocked
