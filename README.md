@@ -3,7 +3,7 @@
 Paste a resume and a job description. Four AI agents (CrewAI + Groq) return a
 skills-match analysis, a tailored summary, a cover letter and interview prep.
 
-**Live demo:** PASTE-YOUR-STREAMLIT-LINK-HERE
+**Live demo:** https://ai-job-application-crew-vgshbk56cavkczp9veejo2.streamlit.app/
 (If the app is asleep, click the wake-up button and wait about 30 seconds.)
 
 ## Architecture
